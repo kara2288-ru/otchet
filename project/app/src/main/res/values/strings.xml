@@ -1,0 +1,28 @@
+<resources>
+    <string name="KCK">Service Desk Ultimate</string>
+
+    <string-array name="device_types">
+        <item>Компьютер / Ноутбук</item>
+        <item>Принтер / МФУ</item>
+        <item>Сервер / Сеть</item>
+        <item>Программное обеспечение</item>
+        <item>Телефония</item>
+        <item>Электрика</item>
+        <item>Другое</item>
+    </string-array>
+
+    <string-array name="priorities">
+        <item>Низкий</item>
+        <item>Средний</item>
+        <item>Высокий</item>
+        <item>Критический</item>
+    </string-array>
+
+    <string-array name="ticket_statuses">
+        <item>Новая</item>
+        <item>В работе</item>
+        <item>Ожидание</item>
+        <item>Выполнено</item>
+        <item>Отменено</item>
+    </string-array>
+</resources>

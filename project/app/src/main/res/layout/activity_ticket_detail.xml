@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- Шапка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFF"
+        android:padding="16dp"
+        android:elevation="4dp"
+        android:gravity="center_vertical">
+        <Button
+            android:id="@+id/btnBack"
+            android:text="← Назад"
+            android:textColor="#757575"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/tvHeader"
+            android:text="Заявка #..."
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginLeft="16dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_weight="1" android:layout_width="match_parent" android:layout_height="0dp">
+        <LinearLayout android:padding="16dp" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <!-- Панель Админа -->
+            <LinearLayout
+                android:id="@+id/adminPanel"
+                android:orientation="vertical"
+                android:background="#E3F2FD"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:text="Управление" android:textStyle="bold" android:textColor="#1565C0" android:layout_marginBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <EditText android:id="@+id/etAdmName" android:hint="Имя исполнителя" android:background="#FFF" android:padding="8dp" android:layout_marginBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <Spinner android:id="@+id/spStatus" android:background="#FFF" android:entries="@array/ticket_statuses" android:layout_marginBottom="8dp" android:layout_width="match_parent" android:layout_height="40dp"/>
+                <Button android:id="@+id/btnSave" android:text="Сохранить" android:backgroundTint="#1565C0" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <!-- Карточка Инфо -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="#FFF"
+                android:padding="16dp"
+                android:elevation="2dp"
+                android:layout_marginBottom="16dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content">
+
+                <TextView android:text="ИНФОРМАЦИЯ" android:textStyle="bold" android:textColor="#999" android:textSize="12sp" android:layout_marginBottom="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:id="@+id/tvClient" android:text="..." android:textStyle="bold" android:layout_marginBottom="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:id="@+id/tvOrg" android:text="..." android:layout_marginBottom="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:id="@+id/tvDesc" android:text="..." android:textSize="16sp" android:layout_marginBottom="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:id="@+id/tvLoc" android:text="..." android:textColor="#757575" android:layout_marginBottom="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                <TextView android:id="@+id/tvStatus" android:text="..." android:textColor="#1976D2" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <!-- Чат -->
+            <TextView android:text="Комментарии" android:textStyle="bold" android:layout_marginBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:id="@+id/chatLayout" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Ввод сообщения -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="#FFF"
+        android:padding="8dp"
+        android:elevation="8dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:id="@+id/etMsg" android:hint="Сообщение..." android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btnSend" android:text="➤" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
